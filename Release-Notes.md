@@ -2,6 +2,7 @@
 
 This wiki contains a brief note on the releases, which may not be included in the integration docs. It also contains change information, on what bugs have been fixed, and what features have been added in the current version.
 
+* [v0.6.25.3](#v06253)
 * [v0.6.25.2](#v06252)
 * [v0.6.25.1](#v06251)
 * [v0.6.25](#v0625)
@@ -14,6 +15,10 @@ This wiki contains a brief note on the releases, which may not be included in th
 * [v0.6.21.1](#v06211)
 * [v0.6.21](#v0621)
 * [v0.6.20](#v0620)
+
+## v0.6.25.3
++ Bug fixes
++ OTP Receiver enhancements
 
 ## v0.6.25.2
 + Sending "realtime" analytics with "sessionInfo" on Broswer Close Callback.
