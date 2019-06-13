@@ -2,6 +2,7 @@
 
 This wiki contains a brief note on the releases, which may not be included in the integration docs. It also contains change information, on what bugs have been fixed, and what features have been added in the current version.
 
+* [v1.0.7](#v107)
 * [v0.6.25.3](#v06253)
 * [v0.6.25.2](#v06252)
 * [v0.6.25.1](#v06251)
@@ -15,6 +16,18 @@ This wiki contains a brief note on the releases, which may not be included in th
 * [v0.6.21.1](#v06211)
 * [v0.6.21](#v0621)
 * [v0.6.20](#v0620)
+
+## v1.0.7
++ Integration Revamping
++ Marking legacy integration as deprecated
++ Added Rupay Support
++ Custom Branding via JuspayPaymentsCallback
++ Workaround for Chrome/Webview crash during update android bug
++ Adding prefetch for proactive asset updates
++ Internal code revamp
++ MPIN Support
++ SDK size reduction
++ Sending real-time insights for quick analytics
 
 ## v0.6.25.3
 + Bug fixes
